@@ -22,6 +22,15 @@
         "repo": "cagriy/cc-plugin"
       },
       "description": "Session-scoped /cc-model and /cc-effort that accept the cache confirmation, and /cc-clear that runs a follow-up action after clearing."
+    },
+    {
+      "name": "seer",
+      "displayName": "Seer",
+      "source": {
+        "source": "github",
+        "repo": "cagriy/seer"
+      },
+      "description": "Evidence-based scenario forecasting: research, a blind cross-provider forecasting pair, challenge and a scored track record."
     }
   ]
 }
